@@ -1,4 +1,8 @@
+.venv/
 .env
-data/fyers_token.json
 __pycache__/
 *.pyc
+.streamlit/secrets.toml
+data/fyers_token.json
+fyersApi.log
+fyersRequests.log
